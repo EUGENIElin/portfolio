@@ -88,8 +88,9 @@
     .section-heading { display: grid; grid-template-columns: 190px 1fr; gap: 35px; margin-bottom: 42px; align-items: start; }
     .section-heading h2 { font: 600 clamp(38px, 5vw, 58px)/.95 var(--serif); letter-spacing: -.025em; margin: 0; }
     .section-intro { max-width: 650px; color: var(--muted); margin: 4px 0 0; }
-    .about-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
-    .about-grid p { margin: 0 0 17px; max-width: 590px; }
+    .about-grid { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 35px; }
+    .about-grid > div { grid-column: 2; min-width: 0; }
+    .about-grid p { margin: 0 0 17px; max-width: 850px; }
     .about-aside { border-left: 1px solid var(--line); padding-left: 28px; color: var(--muted); }
     .about-aside strong { display: block; color: var(--ink); font: 600 25px/1.2 var(--serif); margin-bottom: 8px; }
     .audience-links { display: flex; gap: 28px; margin-top: 25px; flex-wrap: wrap; }
@@ -154,6 +155,7 @@
       .section { padding: 62px 0; }
       .section-heading { grid-template-columns: 1fr; gap: 13px; margin-bottom: 30px; }
       .about-grid, .extras-grid { grid-template-columns: 1fr; gap: 25px; }
+      .about-grid > div { grid-column: 1; }
       .about-aside { border-left: 0; border-top: 1px solid var(--line); padding: 20px 0 0; }
       .timeline-item { grid-template-columns: 1fr; gap: 8px; }
       .skills-grid, .education-grid { grid-template-columns: 1fr; gap: 28px; }
