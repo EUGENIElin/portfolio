@@ -88,7 +88,7 @@
     .section-heading { display: grid; grid-template-columns: 190px 1fr; gap: 35px; margin-bottom: 42px; align-items: start; }
     .section-heading h2 { font: 600 clamp(38px, 5vw, 58px)/.95 var(--serif); letter-spacing: -.025em; margin: 0; }
     .section-intro { max-width: 650px; color: var(--muted); margin: 4px 0 0; }
-    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 58px; }
+    .about-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
     .about-grid p { margin: 0 0 17px; max-width: 590px; }
     .about-aside { border-left: 1px solid var(--line); padding-left: 28px; color: var(--muted); }
     .about-aside strong { display: block; color: var(--ink); font: 600 25px/1.2 var(--serif); margin-bottom: 8px; }
@@ -124,7 +124,7 @@
     .education-card h3 { font: 600 25px/1.1 var(--serif); margin: 0 0 8px; }
     .education-card p { color: var(--muted); font-size: 12px; margin: 4px 0; }
     .education-card .gpa { color: var(--ink); margin-top: 12px; }
-    .extras-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .extras-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 40px; }
     .extra { border-top: 1px solid var(--ink); padding-top: 15px; }
     .extra h3 { font: 600 27px var(--serif); margin: 0 0 8px; }
     .extra p { color: var(--muted); font-size: 13px; margin: 0 0 13px; }
@@ -308,8 +308,9 @@
               <h3>Deloitte Taiwan</h3>
               <div class="role" data-en="Cyber Consultant · Technology & Transformation" data-zh="Cyber Consultant · Technology & Transformation">Cyber Consultant · Technology & Transformation</div>
               <ul>
-                <li data-en="Support enterprise IT governance and cybersecurity engagements, including ISO 27001 implementation, maintenance, and scope expansion." data-zh="協助企業 IT 治理與資訊安全專案，包含 ISO 27001 導入、維護及範圍擴展。">Support enterprise IT governance and cybersecurity engagements, including ISO 27001 implementation, maintenance, and scope expansion.</li>
-                <li data-en="Assist with stakeholder interviews, evidence reviews, control assessments, documentation, and project progress tracking." data-zh="協助利害關係人訪談、佐證資料檢視、控制措施評估、文件整理與專案進度追蹤。">Assist with stakeholder interviews, evidence reviews, control assessments, documentation, and project progress tracking.</li>
+                <li data-en="Support enterprise IT and cloud-related projects, including ISO 27001 implementation, maintenance, and scope expansion, as well as cloud governance and security initiatives." data-zh="支援企業 IT 與雲端相關專案，包含 ISO 27001 導入、維護及範圍擴展，以及雲端治理與資安相關工作。">Support enterprise IT and cloud-related projects, including ISO 27001 implementation, maintenance, and scope expansion, as well as cloud governance and security initiatives.</li>
+                <li data-en="Participate in client interviews to understand IT operations, business requirements, and cloud-related practices." data-zh="參與客戶訪談，了解 IT 營運、業務需求及雲端相關作業方式。">Participate in client interviews to understand IT operations, business requirements, and cloud-related practices.</li>
+                <li data-en="Contribute to assessments and project delivery through architecture reviews, documentation analysis, consolidation of findings, and progress tracking." data-zh="透過架構檢視、文件分析、發現事項彙整及進度追蹤，協助評估工作與專案交付。">Contribute to assessments and project delivery through architecture reviews, documentation analysis, consolidation of findings, and progress tracking.</li>
               </ul>
             </div>
           </article>
@@ -319,8 +320,10 @@
               <h3>Cathay Financial Holdings</h3>
               <div class="role" data-en="IT Talent Training Program · Cathay Life" data-zh="資訊人才培訓計畫 · 國泰人壽">IT Talent Training Program · Cathay Life</div>
               <ul>
-                <li data-en="Selected for a 15-week intensive program with a 10% acceptance rate; completed foundational training in SQL, Java, JavaScript, Spring Boot, and Vue.js." data-zh="入選錄取率約 10% 的 15 週密集培訓計畫，完成 SQL、Java、JavaScript、Spring Boot 與 Vue.js 等基礎訓練。">Selected for a 15-week intensive program with a 10% acceptance rate; completed foundational training in SQL, Java, JavaScript, Spring Boot, and Vue.js.</li>
-                <li data-en="Collaborated on a digital insurance capstone, contributing to business requirement clarification and workflow design." data-zh="參與數位保險團隊專題，協助釐清商業需求並規劃相關作業流程。">Collaborated on a digital insurance capstone, contributing to business requirement clarification and workflow design.</li>
+                <li data-en="Selected for a 15-week intensive IT training program covering SQL, Java, JavaScript, Spring Boot, and Vue.js." data-zh="入選 15 週密集資訊人才培訓計畫，接受 SQL、Java、JavaScript、Spring Boot 與 Vue.js 等技術訓練。">Selected for a 15-week intensive IT training program covering SQL, Java, JavaScript, Spring Boot, and Vue.js.</li>
+                <li data-en="Collaborated with team members to develop and launch a web application, contributing to front-end development and system integration." data-zh="與團隊合作開發並推出網頁應用程式，參與前端開發及系統整合。">Collaborated with team members to develop and launch a web application, contributing to front-end development and system integration.</li>
+                <li data-en="Focused on front-end development using JavaScript, with practical experience in Java, SQL, and API integration." data-zh="主要負責 JavaScript 前端開發，並累積 Java、SQL 及 API 串接的實作經驗。">Focused on front-end development using JavaScript, with practical experience in Java, SQL, and API integration.</li>
+                <li data-en="Worked with teammates to translate project requirements into system functions, connect application components, and test workflows before deployment." data-zh="與團隊將專案需求轉化為系統功能、串接應用程式元件，並於部署前測試操作流程。">Worked with teammates to translate project requirements into system functions, connect application components, and test workflows before deployment.</li>
               </ul>
             </div>
           </article>
@@ -420,19 +423,16 @@
             <p data-en="Coordinated 14 student events and served as the lead organizer and host for a semester showcase attended by nearly 1,000 people. Also contributed to social media and promotional video production." data-zh="策劃執行 14 場社團活動，並擔任學期成果發表會總召與主持，活動參與人數近千人；也參與社群經營及宣傳影片製作。">Coordinated 14 student events and served as the lead organizer and host for a semester showcase attended by nearly 1,000 people. Also contributed to social media and promotional video production.</p>
             <a class="project-link" href="https://www.youtube.com/playlist?list=PLX93D3YeFRHqPjkZWLmiNbUYUd-8C3qGC" target="_blank" rel="noopener noreferrer" data-en="WATCH EVENT RECAP ↗" data-zh="觀看活動紀錄 ↗">WATCH EVENT RECAP ↗</a>
           </article>
-          <article class="extra">
-            <h3>Reels Production</h3>
-            <p data-en="Took part in branded short-form video production, from brainstorming and scripting to filming and social content." data-zh="參與品牌合作短影音製作，從發想、腳本規劃到拍攝與社群內容皆有參與。">Took part in branded short-form video production, from brainstorming and scripting to filming and social content.</p>
-            <a class="project-link" href="https://www.instagram.com/reel/DIjAGk6yoEM/?igsh=MXBlN3V0andxOGluYg%3D%3D" target="_blank" rel="noopener noreferrer" data-en="WATCH REEL ↗" data-zh="觀看作品 ↗">WATCH REEL ↗</a>
-          </article>
         </div>
       </div>
     </section>
 
     <section class="contact-section" id="contact">
       <div class="shell contact-grid">
-        <div>
+        <div class="contact-heading">
           <div class="section-kicker">07 / CONTACT</div>
+          <h2 data-en="Let’s connect." data-zh="保持聯繫。">Let’s connect.</h2>
+          <p data-en="Open to conversations about business, technology, and digital products." data-zh="歡迎交流商業、科技與數位產品相關機會。">Open to conversations about business, technology, and digital products.</p>
         </div>
         <div class="contact-links">
           <a href="mailto:uuclin25@gmail.com">uuclin25@gmail.com ↗</a>
